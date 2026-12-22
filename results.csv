@@ -1,0 +1,11 @@
+rank,model,category,learning_type,pr_auc,roc_auc,f1,precision,recall,threshold_val,tp,fp,fn,tn,train_time_sec,infer_time_sec,note
+1,04 XGBoost,Tree-based,Supervised,0.884024,0.978259,0.868132,0.940476,0.806122,0.973206,79,5,19,56859,12.477,0.104,"hist, scale_pos_weight=577.1, best_iter=793"
+2,03 Random Forest,Tree-based,Supervised,0.853924,0.969896,0.858639,0.88172,0.836735,0.378013,82,11,16,56853,34.058,0.1007,"n_estimators=200, max_depth=16, balanced_subsample"
+3,06 KNN,Distance/Density,Supervised,0.841904,0.938651,0.852792,0.848485,0.857143,0.270805,84,15,14,56849,0.851,4.9876,"k=5, kd_tree, train-top10=V17,V14,V12,V10,V3,V16,V7,V11,V4,V18"
+4,08 MLP (PyTorch),Neural Network,Supervised,0.736296,0.968478,0.816327,0.816327,0.816327,0.937207,80,18,18,56846,40.564,0.008,"64-32-1, pos_weight=24.0, best_epoch=11"
+5,01 Logistic Regression,Statistical/Linear,Supervised,0.715357,0.972702,0.818653,0.831579,0.806122,1.0,79,16,19,56848,0.363,0.0053,"StandardScaler+log1p(Amount), class_weight=balanced"
+6,09 Autoencoder (PyTorch),Neural Network,Unsupervised/Semi,0.284575,0.944957,0.406015,0.321429,0.55102,7.648459,54,114,44,56750,23.8,0.0055,"30-20-10-20-30, MSE, normal-only fit, best_epoch=20"
+7,10 Isolation Forest,Unsupervised,Unsupervised,0.232065,0.961321,0.271277,0.183453,0.520408,0.112946,51,227,47,56637,0.76,0.5922,"n_estimators=200, max_samples=256, unlabeled train"
+8,07 LOF,Distance/Density,Unsupervised,0.119948,0.956143,0.228188,0.146132,0.520408,0.546939,51,298,47,56566,4.133,3.06,"novelty=True, n_neighbors=20, normal_fit_n=50000"
+9,02 Gaussian Naive Bayes,Statistical/Linear,Supervised,0.082671,0.964089,0.16538,0.092707,0.765306,1.0,75,734,23,56130,0.093,0.039,StandardScaler+log1p(Amount)
+10,05 LightGBM,Tree-based,Supervised,0.002838,0.13826,0.0,0.0,0.0,1.0,0,134,98,56730,0.697,0.0071,"scale_pos_weight=577.1, best_iter=2"
